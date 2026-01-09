@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 220px;
+  padding: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  cursor: pointer;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+}
